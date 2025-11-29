@@ -1,1 +1,1 @@
-{ "com.rcrc.riyadhjourneyplanner.debug": { "minVersionName": "1.0.0" } }
+{ "com.rcrc.riyadhjourneyplanner.debug": { "minVersionName": "1.0.0", "enable": true, "force": false  } }
